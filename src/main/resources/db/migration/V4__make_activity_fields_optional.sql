@@ -1,0 +1,6 @@
+ALTER TABLE activities
+    ALTER COLUMN customer_id DROP NOT NULL,
+    ALTER COLUMN title DROP NOT NULL;
+
+ALTER TABLE activities
+    ADD COLUMN has_time BOOLEAN NOT NULL DEFAULT TRUE;
