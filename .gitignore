@@ -33,3 +33,9 @@ build/
 
 ### VS Code ###
 .vscode/
+
+# Local development assistant configuration
+AGENTS.md
+CLAUDE.md
+.claude/
+.codex/
